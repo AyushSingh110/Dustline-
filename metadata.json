@@ -1,0 +1,8 @@
+{
+  "name": "DUSTLINE",
+  "description": "A fast-paced top-down desert frontier tactical arena shooter with three distinct weapons, destructible cover combat, telegraphed enemy squads, and boss encounters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
