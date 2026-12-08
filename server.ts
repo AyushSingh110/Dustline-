@@ -21,7 +21,9 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const PORT = Number(process.env.PORT) || 3000;
-const IS_PROD = process.env.NODE_ENV === 'production';
+// `--production` lets `npm start` enable production mode on every OS
+// (inline `NODE_ENV=production` env syntax does not work in Windows cmd).
+const IS_PROD = process.env.NODE_ENV === 'production' || process.argv.includes('--production');
 const MAX_ROOMS = 24;
 const TICK_RATE_HZ = 20;
 
